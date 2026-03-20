@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="MainVC" id="BYZ-38-t0r" customClass="ViewController" customModule="FitnessApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="zUL-g2-ie4">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="zUL-g2-ie4" secondAttribute="bottom" id="9HB-28-hus"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="zUL-g2-ie4" secondAttribute="trailing" id="PFR-DE-C7D"/>
+                            <constraint firstItem="zUL-g2-ie4" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="m9C-NI-d2e"/>
+                            <constraint firstItem="zUL-g2-ie4" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="wf2-5p-PKX"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="6cI-kI-pkg"/>
+                    <connections>
+                        <outlet property="tableView" destination="zUL-g2-ie4" id="qEK-8d-jD3"/>
+                        <segue destination="cJi-Jv-3kG" kind="presentation" identifier="goToWorkout" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="Xyh-nT-mkX"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1063.3587786259541" y="3.5211267605633805"/>
+        </scene>
+        <!--Circle View Controller-->
+        <scene sceneID="CdQ-vR-Mm2">
+            <objects>
+                <viewController id="cJi-Jv-3kG" customClass="CircleViewController" customModule="FitnessApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="lf0-JI-uyf">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="h6E-9H-3aU" customClass="CircleView" customModule="FitnessApp" customModuleProvider="target">
+                                <rect key="frame" x="20" y="249.66666666666663" width="353" height="353"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ybg-pz-9uk" customClass="LottieAnimationView" customModule="Lottie">
+                                        <rect key="frame" x="101.66666666666669" y="101.33333333333334" width="150" height="150"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="150" id="juO-6b-rSV"/>
+                                            <constraint firstAttribute="width" constant="150" id="yLX-lx-4q3"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="Ybg-pz-9uk" firstAttribute="centerX" secondItem="h6E-9H-3aU" secondAttribute="centerX" id="0Cq-wP-AO0"/>
+                                    <constraint firstItem="Ybg-pz-9uk" firstAttribute="centerY" secondItem="h6E-9H-3aU" secondAttribute="centerY" id="Jy7-Oh-9Og"/>
+                                    <constraint firstAttribute="width" secondItem="h6E-9H-3aU" secondAttribute="height" id="dWQ-CX-Tpq"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="HAp-3c-2SH"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="HAp-3c-2SH" firstAttribute="trailing" secondItem="h6E-9H-3aU" secondAttribute="trailing" constant="20" id="Kqu-TN-lvB"/>
+                            <constraint firstItem="h6E-9H-3aU" firstAttribute="centerY" secondItem="lf0-JI-uyf" secondAttribute="centerY" id="d7Y-nz-fKn"/>
+                            <constraint firstItem="h6E-9H-3aU" firstAttribute="leading" secondItem="HAp-3c-2SH" secondAttribute="leading" constant="20" id="zNS-O6-0Gh"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="circleView" destination="h6E-9H-3aU" id="wXz-u6-0iW"/>
+                        <outlet property="lottieView" destination="Ybg-pz-9uk" id="pjp-Cp-4dg"/>
+                        <segue destination="GHh-GM-flK" kind="presentation" identifier="goToResults" modalPresentationStyle="overFullScreen" modalTransitionStyle="crossDissolve" id="TDS-M0-ryE"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aWm-RG-AAU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1866.4122137404579" y="3.5211267605633805"/>
+        </scene>
+        <!--Results View Controller-->
+        <scene sceneID="KOQ-jq-AVt">
+            <objects>
+                <viewController id="GHh-GM-flK" customClass="ResultsViewController" customModule="FitnessApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="rrC-il-GGy">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Av7-7q-V4K">
+                                <rect key="frame" x="20" y="249.66666666666663" width="353" height="353"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="juE-ZB-xdF" customClass="LottieAnimationView" customModule="Lottie">
+                                        <rect key="frame" x="101.66666666666669" y="20.000000000000028" width="150" height="150"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="150" id="L2u-5G-raS"/>
+                                            <constraint firstAttribute="height" constant="150" id="dd5-YF-SPZ"/>
+                                        </constraints>
+                                    </view>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Congratulations" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cjG-FC-sGk">
+                                        <rect key="frame" x="116" y="200.00000000000003" width="121" height="21"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bbu-71-3Oq" customClass="ShadowButton" customModule="FitnessApp" customModuleProvider="target">
+                                        <rect key="frame" x="20" y="251" width="313" height="45"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="45" id="e7j-bG-c06"/>
+                                        </constraints>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Submit"/>
+                                        <connections>
+                                            <action selector="submitButtonTapped:" destination="GHh-GM-flK" eventType="touchUpInside" id="guI-rv-Wrt"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="juE-ZB-xdF" firstAttribute="centerX" secondItem="Av7-7q-V4K" secondAttribute="centerX" id="A0J-3E-DH3"/>
+                                    <constraint firstAttribute="trailing" secondItem="bbu-71-3Oq" secondAttribute="trailing" constant="20" id="MzW-ti-S5f"/>
+                                    <constraint firstItem="cjG-FC-sGk" firstAttribute="centerX" secondItem="Av7-7q-V4K" secondAttribute="centerX" id="Oej-e3-iEJ"/>
+                                    <constraint firstItem="bbu-71-3Oq" firstAttribute="top" secondItem="cjG-FC-sGk" secondAttribute="bottom" constant="30" id="PqV-Rz-qB6"/>
+                                    <constraint firstItem="juE-ZB-xdF" firstAttribute="top" secondItem="Av7-7q-V4K" secondAttribute="top" constant="20" id="Qjq-yz-UUc"/>
+                                    <constraint firstItem="cjG-FC-sGk" firstAttribute="top" secondItem="juE-ZB-xdF" secondAttribute="bottom" constant="30" id="XC1-bo-gml"/>
+                                    <constraint firstAttribute="width" secondItem="Av7-7q-V4K" secondAttribute="height" id="XQA-q9-kej"/>
+                                    <constraint firstItem="bbu-71-3Oq" firstAttribute="leading" secondItem="Av7-7q-V4K" secondAttribute="leading" constant="20" id="rwI-5I-dre"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="JAH-dH-fG1"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Av7-7q-V4K" firstAttribute="centerY" secondItem="rrC-il-GGy" secondAttribute="centerY" id="8YG-yh-Fko"/>
+                            <constraint firstItem="Av7-7q-V4K" firstAttribute="centerX" secondItem="rrC-il-GGy" secondAttribute="centerX" id="PM4-OP-226"/>
+                            <constraint firstItem="Av7-7q-V4K" firstAttribute="leading" secondItem="JAH-dH-fG1" secondAttribute="leading" constant="20" id="QaY-wW-5Pc"/>
+                            <constraint firstItem="JAH-dH-fG1" firstAttribute="trailing" secondItem="Av7-7q-V4K" secondAttribute="trailing" constant="20" id="aag-JY-DrK"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="lottieView" destination="juE-ZB-xdF" id="ODj-Y7-Ix2"/>
+                        <outlet property="resultsView" destination="Av7-7q-V4K" id="iLT-Ki-zRz"/>
+                        <outlet property="submitButton" destination="bbu-71-3Oq" id="vvM-hg-Gmk"/>
+                        <outlet property="titleLabel" destination="cjG-FC-sGk" id="0LH-Rm-4qP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gIB-3F-8aY" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2663.3587786259541" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
